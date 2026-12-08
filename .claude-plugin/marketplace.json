@@ -1,0 +1,13 @@
+{
+  "name": "passkey-approvals",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "passkey-approvals",
+      "source": "./",
+      "description": "Passkey (WebAuthn) approval service for guard overrides: the owner signs the exact blocked command; an agent can file a block but never approve one. Includes the wait client and a break-glass approve-override command."
+    }
+  ]
+}
